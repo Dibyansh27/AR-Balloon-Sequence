@@ -2,6 +2,8 @@
 
 An Android augmented reality game by [Dibyansh Garg](https://github.com/Dibyansh27). Find and pop the balloons numbered **1 through 10**, in order, before the 60-second timer reaches zero.
 
+![A preview of numbered balloon models 6, 7 and 8 rendered from the Unity project](docs/balloons.webp)
+
 ## Play
 
 Look around with the phone and line up the next number with the center of the camera. Tap the on-screen button to pop it. Other numbers stay in play and score no points. The balloons appear at random among 20 positions, drift upward and disappear after ten seconds.
